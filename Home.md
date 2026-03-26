@@ -61,9 +61,9 @@ RTL8752H_Github_Repo/
 │   ├── SPI/Interrupt/
 │   │   ├── mdk/              # Keil project files
 │   │   ├── Config/           # Hardware configuration (DEV_Config)
-│   │   ├── Fonts/            # Font files for display
-│   │   ├── GUI/              # Graphics library
-│   │   └── Example/          # Image data
+│   │   ├── Fonts/            # Font files for epaper display
+│   │   ├── GUI/              # Epaper Graphics library
+│   │   └── Example/          # Epaper Image data
 │   ├── GPIO/                 # GPIO examples
 │   ├── I2C/Self_Test/        # I2C BMP sensor demo
 │   └── RTC/Dlps/             # RTC and DLPS demos
